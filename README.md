@@ -9,4 +9,5 @@ Games: 55 total — the 52-game batch built 2026-11-24/25, plus Batjet, Aqua Dri
 
 - Website: https://xylondrag.github.io/Operation-Innerspace-Website/
 - Latest release v30: https://github.com/XylonDrag/Loopit-Games/releases/tag/operation-inner-space-v30
+- YouTube playlist: https://www.youtube.com/playlist?list=PLIYHkrnFS-fA
 - Discord: coming soon
